@@ -1,27 +1,44 @@
-## Christopher Kennedy
+# Christopher Kennedy
 
-Infrastructure engineer in Spring Hill, Florida, moving toward solutions engineering.
+Founder of [ClaimResolve](https://claimresolve.io) · Infrastructure engineer · Spring Hill, Florida
 
-Twelve years as the only field engineer for a third-party maintenance branch — 250+ enterprise
-customers across healthcare, government, telecom, manufacturing, retail and gaming. 3,528 service
-calls, 94.37% of them correctly diagnosed on the first visit. If it's enterprise storage or compute
-and it stopped working, I've probably had my hands in it.
+I build software for medical coders, on the same principle I spent twelve years
+applying in data centers: if you can't show your work, it isn't done.
 
-### Why most of this is private
+## ClaimResolve (patent pending)
 
-The main project is an AI-assisted medical coding and audit-defense workflow, held back while
-intellectual-property filings are in progress. The rest is automation I built for my own work —
-document generation, monitoring helpers, and local model pipelines. Happy to walk through the
-architecture of any of it on a call.
+ClaimResolve reads a provider's note and codes the diagnoses by the book, with the
+sentence and the rule behind every code. When it isn't sure, it asks a coder
+instead of guessing. Every code keeps a full record of what was proposed, what
+changed, and who signed, so an audit or a payer dispute starts with answers.
 
-### What I work on
+It runs on infrastructure I designed and operate myself, tested every night
+against a hospital-style environment that connects the way a real one does.
+The code is private while the patent is pending. Health systems and coding teams
+can request a private briefing at [claimresolve.io](https://claimresolve.io).
 
-- **Storage and compute** — EMC VNX / Isilon / XtremIO, HPE 3PAR / ProLiant / Synergy,
+## Before ClaimResolve
+
+Twelve years as the only field engineer for a third-party maintenance branch,
+supporting 250+ enterprise customers across healthcare, government, finance,
+telecom, manufacturing, retail, and gaming.
+
+- 3,528 service calls, 94.37% fixed on the first visit
+- 100% SLA attainment, with no engineer-attributable misses
+- Experienced with HIPAA data handling and chain of custody
+
+If it's enterprise storage or compute and it stopped working, I've probably had my hands in it.
+
+## What I work on
+
+- **Healthcare software**: diagnosis coding, audit trails, EHR integration over APIs
+- **Storage and compute**: EMC VNX / Isilon / XtremIO, HPE 3PAR / ProLiant / Synergy,
   IBM Power i and p, Storwize, NetApp ONTAP, Cisco UCS, Nutanix, Dell PowerEdge
-- **Legacy iron nobody else wants to touch** — AIX, IBM i, HP-UX, OpenVMS, HP9000, DEC Alpha
-- **Monitoring integration** — SNMP, SMTP traps, agent- and appliance-based
-- **Local AI tooling** — Claude Code, Codex, Ollama
+- **Legacy systems nobody else wants to touch**: AIX, IBM i, HP-UX, OpenVMS, HP 9000, DEC Alpha
+- **Monitoring integration**: SNMP, SMTP traps, agent- and appliance-based
+- **AI engineering**: Claude Code, Codex, local model pipelines on my own hardware
 
-### Elsewhere
+## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/christopher-kennedy-solutions) · wisconsin.kennedy@gmail.com
+[LinkedIn](https://www.linkedin.com/in/christopher-kennedy-solutions) ·
+[claimresolve.io](https://claimresolve.io) · briefings@claimresolve.io
