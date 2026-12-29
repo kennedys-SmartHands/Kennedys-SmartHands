@@ -1,13 +1,13 @@
 # Christopher Kennedy
 
-Founder of [ClaimResolve](https://claimresolve.io) · Infrastructure engineer · Homosassa, Florida
+Founder of [claimresolve](https://claimresolve.io) · Infrastructure engineer · Homosassa, Florida
 
 I build software for medical coders, on the same principle I spent twelve years
 applying in data centers: if you can't show your work, it isn't done.
 
-## ClaimResolve (patent pending)
+## claimresolve (patent pending)
 
-ClaimResolve reads a provider's note and codes the diagnoses by the book, with the
+Claimresolve reads a provider's note and codes the diagnoses by the book, with the
 sentence and the rule behind every code. When it isn't sure, it asks a coder
 instead of guessing. Every code keeps a full record of what was proposed, what
 changed, and who signed, so an audit or a payer dispute starts with answers.
@@ -17,7 +17,7 @@ against a hospital-style environment that connects the way a real one does.
 The code is private while the patent is pending. Health systems and coding teams
 can request a private briefing at [claimresolve.io](https://claimresolve.io).
 
-## Before ClaimResolve
+## Before Claimresolve
 
 Twelve years as the only field engineer for a third-party maintenance branch,
 supporting 250+ enterprise customers across healthcare, government, finance,
