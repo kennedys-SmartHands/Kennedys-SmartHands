@@ -5,7 +5,7 @@ Founder of [claimresolve](https://claimresolve.io) · Infrastructure engineer ·
 I build software for medical coders, on the same principle I spent twelve years
 applying in data centers: if you can't show your work, it isn't done.
 
-## claimresolve (patent pending)
+## Claimresolve (patent pending)
 
 Claimresolve reads a provider's note and codes the diagnoses by the book, with the
 sentence and the rule behind every code. When it isn't sure, it asks a coder
