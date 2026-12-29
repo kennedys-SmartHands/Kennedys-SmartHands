@@ -1,6 +1,6 @@
 # Christopher Kennedy
 
-Founder of [ClaimResolve](https://claimresolve.io) · Infrastructure engineer · Spring Hill, Florida
+Founder of [ClaimResolve](https://claimresolve.io) · Infrastructure engineer · Homosassa, Florida
 
 I build software for medical coders, on the same principle I spent twelve years
 applying in data centers: if you can't show your work, it isn't done.
